@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="800" height="193" viewBox="0 0 800 193" role="img" aria-labelledby="title desc">
-  <title id="title">Player Statistics</title><desc id="desc">Season 2026, 10 counted public activities, 10 commits, 0 pull requests, 0 issues, 1 repositories.</desc>
+  <title id="title">Player Statistics</title><desc id="desc">Season 2026, 12 counted public activities, 12 commits, 0 pull requests, 0 issues, 1 repositories.</desc>
   <defs><pattern id="paper-grain" width="6" height="6" patternUnits="userSpaceOnUse"><path d="M0 1H6 M0 4H6" stroke="#79684b" stroke-width=".3" opacity=".10"/></pattern></defs>
   <rect x="1" y="1" width="798" height="191" rx="6" fill="#e7dbbc" stroke="#bfa477" stroke-width="2"/>
   <rect x="9" y="9" width="782" height="175" rx="3" fill="url(#paper-grain)" stroke="#89764e" stroke-width="1"/>
@@ -11,7 +11,7 @@
     <g fill="#273d30" font-size="16" font-weight="700" letter-spacing="1"><text x="91" y="85" text-anchor="middle">SEASON</text><text x="225" y="85" text-anchor="middle">CON</text><text x="346" y="85" text-anchor="middle">CMT</text><text x="467" y="85" text-anchor="middle">PR</text><text x="588" y="85" text-anchor="middle">ISS</text><text x="709" y="85" text-anchor="middle">REP</text></g>
     <path d="M36 94H764" stroke="#89764e" stroke-width="1.2"/>
     <rect x="36" y="100" width="728" height="41" rx="2" fill="#d3c49f"/>
-    <text x="91" y="130" font-size="26" font-weight="700" fill="#273d30" text-anchor="middle">2026</text><text x="225" y="130" font-size="26" font-weight="700" fill="#273d30" text-anchor="middle">10</text><text x="346" y="130" font-size="26" font-weight="700" fill="#273d30" text-anchor="middle">10</text><text x="467" y="130" font-size="26" font-weight="700" fill="#273d30" text-anchor="middle">0</text><text x="588" y="130" font-size="26" font-weight="700" fill="#273d30" text-anchor="middle">0</text><text x="709" y="130" font-size="26" font-weight="700" fill="#273d30" text-anchor="middle">1</text>
+    <text x="91" y="130" font-size="26" font-weight="700" fill="#273d30" text-anchor="middle">2026</text><text x="225" y="130" font-size="26" font-weight="700" fill="#273d30" text-anchor="middle">12</text><text x="346" y="130" font-size="26" font-weight="700" fill="#273d30" text-anchor="middle">12</text><text x="467" y="130" font-size="26" font-weight="700" fill="#273d30" text-anchor="middle">0</text><text x="588" y="130" font-size="26" font-weight="700" fill="#273d30" text-anchor="middle">0</text><text x="709" y="130" font-size="26" font-weight="700" fill="#273d30" text-anchor="middle">1</text>
     <path d="M36 154H764" stroke="#89764e" stroke-width="1.2"/>
     <text x="400" y="177" text-anchor="middle" fill="#594c34" font-size="13" letter-spacing="1.3" font-weight="500">PUBLIC ACTIVITY · SOK897</text>
   </g>
