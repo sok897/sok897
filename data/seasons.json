@@ -1,4 +1,14 @@
 {
   "schemaVersion": 1,
-  "seasons": {}
+  "seasons": {
+    "2026": {
+      "commits": 10,
+      "pullRequests": 0,
+      "issues": 0,
+      "reviews": 0,
+      "contributions": 10,
+      "repositories": 1,
+      "finalized": false
+    }
+  }
 }
