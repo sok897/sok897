@@ -6,10 +6,10 @@
 
 Electronic engineering undergraduate at Gachon University. I am interested in the connection between physics and electronic systems.
 
-<table>
+<table width="100%">
   <tr>
-    <th align="left" width="50%">Engineering</th>
-    <th align="left" width="50%">Personal interests</th>
+    <th align="left" width="380">Engineering</th>
+    <th align="left" width="380">Personal interests</th>
   </tr>
   <tr>
     <td valign="top">
