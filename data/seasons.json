@@ -8,6 +8,15 @@
       "reviews": 0,
       "contributions": 12,
       "repositories": 1,
+      "finalized": true
+    },
+    "2027": {
+      "commits": 12,
+      "pullRequests": 0,
+      "issues": 0,
+      "reviews": 0,
+      "contributions": 12,
+      "repositories": 1,
       "finalized": false
     }
   }
